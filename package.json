@@ -1,0 +1,19 @@
+{
+  "name": "app-compiler-demo",
+  "version": "1.0.0",
+  "description": "Deterministic multi-stage app compiler demo for natural language to executable app config.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/server.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "keywords": [
+    "app-generator",
+    "compiler",
+    "schema-validation",
+    "ai-engineering"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,222 @@
+{
+  "generatedAt": "deterministic-demo",
+  "total": 20,
+  "successCount": 20,
+  "successRate": 1,
+  "averageLatencyMs": 2.59,
+  "averageRepairsPerRequest": 2.5,
+  "failureTypes": [],
+  "costQualityTradeoff": {
+    "mode": "deterministic_local_rules",
+    "marginalTokenCost": 0,
+    "qualityControls": [
+      "strict_schema_validation",
+      "targeted_repair",
+      "runtime_simulation",
+      "stable_sorting"
+    ],
+    "tradeoff": "The demo uses deterministic local compilation for low latency and zero inference cost. In production, only the intent extraction stage would call an LLM, while validation, repair, and runtime checks stay deterministic."
+  },
+  "runs": [
+    {
+      "id": "crm-premium",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 24.7,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "clinic-booking",
+      "type": "product",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 2.42,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "learning-platform",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.57,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "inventory-pos",
+      "type": "product",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 1.77,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "support-desk",
+      "type": "product",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.96,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "real-estate",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.24,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "fitness-studio",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.41,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "restaurant-orders",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.34,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "freelance-marketplace",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.76,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "event-management",
+      "type": "product",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 2.47,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "vague-app",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.8,
+      "failureTypes": [],
+      "ambiguityScore": 0.72,
+      "conflictCount": 0
+    },
+    {
+      "id": "conflicting-payments",
+      "type": "edge",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.09,
+      "failureTypes": [],
+      "ambiguityScore": 0.44,
+      "conflictCount": 1
+    },
+    {
+      "id": "missing-roles",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.77,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "analytics-no-admin",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 2.02,
+      "failureTypes": [],
+      "ambiguityScore": 0.44,
+      "conflictCount": 1
+    },
+    {
+      "id": "chat-only",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.61,
+      "failureTypes": [],
+      "ambiguityScore": 0.72,
+      "conflictCount": 0
+    },
+    {
+      "id": "healthcare-privacy",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.7,
+      "failureTypes": [],
+      "ambiguityScore": 0.44,
+      "conflictCount": 1
+    },
+    {
+      "id": "marketplace-underspecified",
+      "type": "edge",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 3.57,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    },
+    {
+      "id": "no-login-rbac",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.92,
+      "failureTypes": [],
+      "ambiguityScore": 0.44,
+      "conflictCount": 1
+    },
+    {
+      "id": "unknown-domain",
+      "type": "edge",
+      "success": true,
+      "repairs": 2,
+      "latencyMs": 0.51,
+      "failureTypes": [],
+      "ambiguityScore": 0.72,
+      "conflictCount": 0
+    },
+    {
+      "id": "midway-change",
+      "type": "edge",
+      "success": true,
+      "repairs": 3,
+      "latencyMs": 1.18,
+      "failureTypes": [],
+      "ambiguityScore": 0.12,
+      "conflictCount": 0
+    }
+  ]
+}

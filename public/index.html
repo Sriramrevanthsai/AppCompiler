@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>App Compiler Demo</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace">
+        <aside class="panel controls" aria-label="Compiler input">
+          <div>
+            <p class="eyebrow">Natural language to executable config</p>
+            <h1>App Compiler</h1>
+          </div>
+          <label for="prompt">Product prompt</label>
+          <textarea id="prompt" spellcheck="true">Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.</textarea>
+          <div class="button-row">
+            <button id="compile" type="button">Compile</button>
+            <button id="edge" type="button" class="secondary">Edge Case</button>
+          </div>
+          <button id="stress" type="button" class="tertiary">Stress Repair</button>
+          <div class="metric-grid" aria-label="Compilation metrics">
+            <div>
+              <span id="valid">-</span>
+              <small>valid</small>
+            </div>
+            <div>
+              <span id="repairs">-</span>
+              <small>repairs</small>
+            </div>
+            <div>
+              <span id="latency">-</span>
+              <small>latency</small>
+            </div>
+            <div>
+              <span id="runtime">-</span>
+              <small>runtime</small>
+            </div>
+          </div>
+        </aside>
+
+        <section class="main-grid">
+          <div class="panel app-preview">
+            <div class="panel-head">
+              <h2>Generated App Preview</h2>
+              <span id="preview-role">role -</span>
+            </div>
+            <div class="preview-body">
+              <nav id="preview-nav" aria-label="Generated pages"></nav>
+              <section class="preview-screen">
+                <div class="preview-title">
+                  <div>
+                    <p id="preview-entity">-</p>
+                    <h3 id="preview-page">-</h3>
+                  </div>
+                  <span id="preview-endpoint">-</span>
+                </div>
+                <div id="preview-kpis" class="preview-kpis"></div>
+                <div class="preview-content">
+                  <div class="generated-table-wrap">
+                    <table class="generated-table">
+                      <thead id="preview-table-head"></thead>
+                      <tbody id="preview-table-body"></tbody>
+                    </table>
+                  </div>
+                  <form id="preview-form" class="generated-form" aria-label="Generated form"></form>
+                </div>
+                <div id="preview-rules" class="rule-strip"></div>
+              </section>
+            </div>
+          </div>
+
+          <div class="panel stages">
+            <div class="panel-head">
+              <h2>Pipeline</h2>
+              <span id="hash">hash -</span>
+            </div>
+            <ol id="stages"></ol>
+          </div>
+
+          <div class="panel output">
+            <div class="panel-head">
+              <h2>Generated JSON</h2>
+              <button id="copy" type="button" class="icon-button" title="Copy JSON">Copy</button>
+            </div>
+            <pre id="json"></pre>
+          </div>
+
+          <div class="panel runtime-panel">
+            <div class="panel-head">
+              <h2>Runtime Checks</h2>
+              <span id="runtime-summary">-</span>
+            </div>
+            <ul id="checks"></ul>
+          </div>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
